@@ -10,7 +10,7 @@ RhythmEcho is a VST3 delay plugin that follows your playing instead of locking t
 
 - [Installation](Installation)
 - [Controls Reference](Controls)
-- [How It Works](How-It-Works)
+- [How It Works](How%E2%80%90It%E2%80%90Works)
 - [Roadmap & Contributing](Roadmap)
 - [Report a bug or request a feature](../../issues)
 
