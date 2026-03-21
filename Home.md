@@ -29,4 +29,4 @@ RhythmEcho is a VST3 delay plugin that follows your playing instead of locking t
 
 ## About the Beta
 
-RhythmEcho is a solo project — Rich Rath, Way Music. Each build includes a 2-hour active audio timer (it only counts while audio is passing through the main in). When time runs out, grab the latest build from the [Releases page](../../releases). Installing a new version resets the timer. This is not an expiring demo — it's a nudge to stay current during active beta development.
+RhythmEcho is a solo project — Rich Rath, Way Music. Each build includes a 2-hour active audio timer (it only counts while audio is passing through the main in). When time runs out, grab the latest build from the [Releases page](../releases). Installing a new version resets the timer. This is not an expiring demo — it's a nudge to stay current during active beta development.
