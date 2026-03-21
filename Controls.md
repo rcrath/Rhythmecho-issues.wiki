@@ -36,7 +36,7 @@ Three vertical sliders with level meters and numeric readouts.
 
 ## Fractions (middle section)
 
-**This is the core creative control.** See [How It Works — Fractions](How%E2%80%90It%E2%80%90Works) for a full explanation with examples.
+**This is the core creative control.** See [How It Works — Fractions](How%E2%80%90It%E2%80%90Works#fractions) for a full explanation with examples.
 
 Two rows of buttons:
 - **Top row (numerator):** 1 through 17
