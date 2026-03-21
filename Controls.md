@@ -36,7 +36,7 @@ Three vertical sliders with level meters and numeric readouts.
 
 ## Fractions (middle section)
 
-**This is the core creative control.** See [How It Works — Fractions](How-It-Works#fractions) for a full explanation with examples.
+**This is the core creative control.** See [How It Works — Fractions](How%E2%80%90It%E2%80%90Works#fractions) for a full explanation with examples.
 
 Two rows of buttons:
 - **Top row (numerator):** 1 through 17
@@ -70,4 +70,4 @@ Two rows of buttons:
 
 **Reset** — Returns all controls to factory defaults.
 
-**Time Left in Build** — Counts down the 2-hour active audio period. Displays "EXPIRED" when the build timer runs out and the plugin goes silent. Get the newest build from the [Releases page](../../releases).
+**Time Left in Build** — Counts down the 2-hour active audio period. Displays "EXPIRED" when the build timer runs out and the plugin goes silent. Get the newest build from the [Releases page](../releases).
