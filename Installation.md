@@ -1,6 +1,6 @@
 # Installation
 
-Download the latest installer for your platform from the **[Releases page](../../releases)**.
+Download the latest installer for your platform from the **[Releases page](../releases)**.
 
 Each installer will ask you to read and accept the beta test agreement before installing.
 
