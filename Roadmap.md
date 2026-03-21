@@ -24,7 +24,7 @@
 
 **Report bugs and request features** — use the [Issues tab](../../issues). Search existing issues before opening a new one.
 
-**Get updates** — check the [Releases page](../../releases) for the latest build. File an issue if you need something that hasn't been posted yet.
+**Get updates** — check the [Releases page](../releases) for the latest build. File an issue if you need something that hasn't been posted yet.
 
 ---
 
