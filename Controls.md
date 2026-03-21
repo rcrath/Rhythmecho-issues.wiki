@@ -26,7 +26,7 @@ Three vertical sliders with level meters and numeric readouts.
 
 **Feedback** — How long echoes sustain. Low = a single, decaying repeat. High = long accumulating tails. At maximum, feedback saturates warmly rather than running away. If the echo gets complex and loses its relationship to your playing — especially after changing fractions while playing — slide Feedback to 0 and build it back up. This is a known artifact of changing fractions mid-play, being addressed in v0.9.8.
 
-**Mode** — Switches between **Plain** and **Fancy**. See [How It Works](How%E2%80%90It%E2%80%90Works#plain%E2and%E2fancy%E2mode) for what these do.
+**Mode** — Switches between **Plain** and **Fancy**. See [How It Works](How%E2%80%90It%E2%80%90Works#plain-and-fancy-mode) for what these do.
 
 **Smooth** *(Plain mode only)* — How quickly the delay time snaps to a new value when new timing is detected. Short = immediate. Long = the delay time morphs gradually, which can produce a player-variable tremolo effect. Keep this as short as possible while avoiding any roughness in the sound.
 
