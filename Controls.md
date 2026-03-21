@@ -1,6 +1,6 @@
 # Controls Reference
 
-See also: [How It Works](How-It-Works) for the concepts behind the controls.
+See also: [How It Works](How%E2%80%90It%E2%80%90Works) for the concepts behind the controls.
 
 ---
 
