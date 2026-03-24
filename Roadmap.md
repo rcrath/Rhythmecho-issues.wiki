@@ -1,12 +1,12 @@
 # Roadmap & Contributing
 
-## What's in 0.9.7-beta
+## What's in 0.9.7b-beta
 
 - Three-input routing: main audio, sidechain audio, and MIDI trigger
 - Plain mode (Smooth control) and Fancy mode (Fade/Swell controls)
 - Fractions grid: numerator 1–17, denominator 1–64 plus primes
 - Antichatter, Sensitivity, Comb controls
-- Mono in / mono out (two-instance stereo workaround available)
+- Mono in / mono out (two-instance stereo workaround available — see [Controls](Controls#stereo-workaround))
 
 ## New Features Coming in 0.9.8-beta
 

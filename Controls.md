@@ -1,6 +1,6 @@
 # Controls Reference
 
-See also: [How It Works](How%E2%80%90It%E2%80%90Works) for the concepts behind the controls.
+See also: [How It Works](How‐It‐Works) for the concepts behind the controls.
 
 ---
 
@@ -26,7 +26,7 @@ Three vertical sliders with level meters and numeric readouts.
 
 **Feedback** — How long echoes sustain. Low = a single, decaying repeat. High = long accumulating tails. At maximum, feedback saturates warmly rather than running away. If the echo gets complex and loses its relationship to your playing — especially after changing fractions while playing — slide Feedback to 0 and build it back up. This is a known artifact of changing fractions mid-play, being addressed in v0.9.8.
 
-**Mode** — Switches between **Plain** and **Fancy**. See [How It Works](How%E2%80%90It%E2%80%90Works#plain-and-fancy-mode) for what these do.
+**Mode** — Switches between **Plain** and **Fancy**. See [How It Works](How‐It‐Works#plain-and-fancy-mode) for what these do.
 
 **Smooth** *(Plain mode only)* — How quickly the delay time snaps to a new value when new timing is detected. Short = immediate. Long = the delay time morphs gradually, which can produce a player-variable tremolo effect. Keep this as short as possible while avoiding any roughness in the sound.
 
@@ -36,7 +36,7 @@ Three vertical sliders with level meters and numeric readouts.
 
 ## Fractions (middle section)
 
-**This is the core creative control.** See [How It Works — Fractions](How%E2%80%90It%E2%80%90Works#fractions) for a full explanation with examples.
+**This is the core creative control.** See [How It Works — Fractions](How‐It‐Works#fractions) for a full explanation with examples.
 
 Two rows of buttons:
 - **Top row (numerator):** 1 through 17
@@ -71,3 +71,16 @@ Two rows of buttons:
 **Reset** — Returns all controls to factory defaults.
 
 **Time Left in Build** — Counts down the 2-hour active audio period. Displays "EXPIRED" when the build timer runs out and the plugin goes silent. Get the newest build from the [Releases page](../releases).
+
+---
+
+## Stereo Workaround
+
+RhythmEcho is mono in / mono out in 0.9.7b-beta. Full stereo is coming in v0.9.8 ([#10](../issues/10)). Until then:
+
+1. Insert two instances on two separate mono tracks
+2. Route the same sidechain signal to both
+3. Set a slightly different fraction on each — or the same fraction with slightly different Smooth values — to create stereo width
+4. Pan one instance left, one right
+
+Both instances chase the same rhythm so it stays locked to your playing. The slight difference between instances creates the stereo image. Even 1/1 on both with different Smooth values can produce a wide, natural-feeling stereo echo.

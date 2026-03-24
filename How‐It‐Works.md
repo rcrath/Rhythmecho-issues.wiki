@@ -50,15 +50,15 @@ The fractions stay the same. The delays scale with your tempo. **The relationshi
 
 The Primes section of the denominator row (7, 11, 13, 17) creates delay times with no simple relationship to the beat. Because a prime ratio doesn't divide evenly into any common musical value, patterns using primes take many bars before they repeat — producing a dense, reverb-like wash that still stays loosely attached to the rhythm.
 
-A useful technique: run several instances of RhythmEcho with the same sidechain, each set to a different prime denominator. Each instrument gets its own tail, all rhythmically related but non-repeating — a dense wash that preserves individual instrument definition.
-
 **15/16** creates a "rushed" feel — echoes that consistently land slightly before where the pattern would repeat. **17/16** creates a "lazy" feel — echoes that consistently drift slightly behind. With high feedback and low sensitivity these produce long evolving patterns that take many bars to resolve.
+
+**Multi-instance prime reverb:** Run several instances with the same sidechain, each set to a different prime denominator — 1/7, 1/11, 1/13, 1/17. Route different instruments through different instances. Each element gets its own non-repeating tail, rhythmically related to the source but never cluttering the others. Adjust Feedback on each instance independently to shape how long each tail sustains.
 
 ---
 
 ## Plain and Fancy Mode
 
-When your timing changes, the delay time updates. *How* that update sounds is what Plain and Fancy control. Think of these as two ways of shaping what the delayed sound does when the rhythm shifts.
+When your timing changes, the delay time updates. *How* that update sounds is what Plain and Fancy control.
 
 **Plain** — The delay time moves to the new value as smoothly and quickly as possible. The **Smooth** control sets how fast. Shorter Smooth = more immediate. Longer Smooth = the delay time morphs gradually, which can produce a subtle player-controlled tremolo effect. This is the mode for the most transparent, tightest rhythmic echo.
 
