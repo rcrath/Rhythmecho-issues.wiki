@@ -1,15 +1,3 @@
-# RhythmEcho Beta Wiki
-
-A two-decades-in-development idea that finally works: a delay plugin that follows *your* playing instead of locking to a project BPM.
-
-RhythmEcho is a VST3 delay plugin. Feed it any audio — guitar, drums, piano, a synth stab, even pads — and it creates echoes timed to *your* rhythm. Speed up, slow down, go loose or locked tight: the echoes follow. No tempo map, no grid, no sync cable. Just you and the time you're making.
-
-The idea came from listening to J-Dilla loops and Scratch Perry dub mixes where the echo isn't on the click, it's on the feel. The delays are *alive* — they breathe with the track instead of sitting on top of it. That's what this is trying to do.
-
-**Current beta: 0.9.7b-beta**
-
----
-
 ## Quick Links
 
 - [Installation](Installation)
@@ -43,6 +31,8 @@ The idea came from listening to J-Dilla loops and Scratch Perry dub mixes where 
 **Prime-denominator reverb wash** — run several instances, same sidechain, each with a different prime denominator. Dense, rhythmically attached, never cluttered. See [How It Works — Primes](How‐It‐Works#special-uses-primes).
 
 ---
+## What's New in 0.9.7c-beta3/26 2026
+- signed MacOS installer
 
 ## What's New in 0.9.7b-beta
 
