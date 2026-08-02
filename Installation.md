@@ -51,4 +51,4 @@ RhythmEcho installs as both a **VST3** and an **Audio Unit (AU)**., both signed 
 
 Having trouble? This is a one-person project — if something in the install process doesn't match what you're seeing, [open an issue](../issues) and it'll get sorted out.
 
-NEXT>[[Quick Start - old|Quick Start - old]] 
+NEXT>[[Quick Start]] 
