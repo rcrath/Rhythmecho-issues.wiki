@@ -15,7 +15,7 @@ Plug your instrument in, leave the preset at the default, and play!
 
 Right away, RhythmEcho responds well to material with a clear transient — piano, drums, percussion, guitar, things like that. It also responds well to more subtle transients. It is not threshold or level dependent; it looks for change over time across the frequency spectrum, in the most effective transient-sensing algorithm around.  
 
-The LED at the left end of the Sidechain Input volume slider at the top left will blink once every time a transient is sensed. That blink is the [[onset-detector|beating heart]] of RhythmEcho, setting the root of the rhythm.  If you have a signal with good transients but the light does not blink, turn up the sidechain input; or turn it down if the light blinks more rapidly than your playing.  We will cover other ways to tune the [[input sensitivity]] of RhythmEcho to your playing, but for now, playing something with transients is the way to go.
+The LED at the left end of the Sidechain Input volume slider at the top left will blink once every time a transient is sensed. That blink is the [[onset-detector]] of RhythmEcho, setting the root of the rhythm.  If you have a signal with good transients but the light does not blink, turn up the sidechain input; or turn it down if the light blinks more rapidly than your playing.  We will cover other ways to tune the [[input sensitivity]] of RhythmEcho to your playing, but for now, playing something with transients is the way to go.
 
 
 > [!NOTE]
