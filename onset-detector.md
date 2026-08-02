@@ -6,6 +6,4 @@ I developed my own version of a crest factor algorithm: instead of a threshold, 
 
 The approach in today's RhythmEcho does the rise over time thing but for a bunch of different frequencies, giving them a weighted average score that is the most accurate real-time transient detector available. it can pull quiet transients out of loud signals and even pick up the onset of bowed notes or woodwinds, which have much less in the way of traditional transient spikes.
 
-If you want to go deep on what makes RhythmEcho's transient detection the best, see these resources:
-Go technical on the onset detector. [[onset-detect-compare]]
-For the papers consulted, see [this folder](https://www.dropbox.com/scl/fo/6o9vv5ccc4popt9u2pz1r/AK4xs_ZU4EFYJAq-e2Rab2k?rlkey=rjwbe7wcwl09actxyva2v6ppw&st=32511eqf&dl=0)
+If you want to go deep on what makes RhythmEcho's transient detection the best, see the papers consulted, in [this folder](https://www.dropbox.com/scl/fo/6o9vv5ccc4popt9u2pz1r/AK4xs_ZU4EFYJAq-e2Rab2k?rlkey=rjwbe7wcwl09actxyva2v6ppw&st=32511eqf&dl=0)
