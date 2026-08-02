@@ -1,0 +1,3 @@
+The sidechain monitor is diagnostic. you would not use it in performance or have it on for recording (bypass  would serve the function better if you want on and off.).  It disables all but the sidechain input controls. Let's walk through an example of how to use it, here to set up two channels of [[time glue]]. 
+
+Early in the development process, I would put the SC monitor on and forget, and then wonder why the plugin no longer worked. to avoid that, a gray fog descends over everything but the SC input controls when the monitor is on and the non-SC controls are inoperable.  

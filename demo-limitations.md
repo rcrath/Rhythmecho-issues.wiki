@@ -1,0 +1,3 @@
+The Demo version comes with ten hours of play time — ten hours of RhythmEcho actually being used, with sound coming in and going out. That way you can take your time, as long as you want, to play around with RhythmEcho rather than being forced along by a seven-day demo period. If you run down the timer and your Demo expires, the next version gives you a fresh ten hours. 
+
+What happens when the demo expires? You still have access to all the presets, including any you save, and your saved projects will still recall correctly — you just can't use the controls or save anything new until you update.

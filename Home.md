@@ -1,47 +1,71 @@
-## Quick Links
+# RhythmEcho: Free the Beats
 
-- [Installation](Installation)
-- [Controls Reference](Controls)
-- [How It Works](How‐It‐Works)
-- [Roadmap & Contributing](Roadmap)
-- [About](About)
-- [Report a bug or request a feature](../issues)
+> [!Skip the intro]
+> - [[demo limitations]]
+> - [[Installation]]
+> - [[Quick-Start]]
+>-  [[FAFO]]!
 
----
+## **Play a rhythm. The echo follows you.**
+RhythmEcho listens to how you play and creates echoes timed to your rhythm — not to a metronome, not to a BPM, not synced, not on any grid but the rhythm you give it instead of it giving you. RhythmEcho listens to the timing of what you actually play — or a sidechain input, or MIDI — and continuously re-derives its echo time from that. A timing mirror:  Play faster, the echoes get shorter. Play slower, they stretch out. Go loose, they go loose with you. It's a timing mirror, not a conventional tempo-locked delay. 
 
-## Quick Start
+you can get wild glitchy runaway sounds that go on forever. Don't let the extremes fool you into thinking that it is only good for mad professor experimental dub outings though. RhythmEcho can also be used so subtly that the effect is practically subliminal, but you will immediately notice its absence when you turn it off.  It can provide just that little extra bit of sparkle, polish, or -- one of the secret weapons -- [[time glue]] that can take your tracks to the next level.  
 
-1. **Install** the VST3 for your platform — see [Installation](Installation)
-2. Route audio into the **main in** (serves as both echo source and rhythm source if nothing else is connected)
-3. Optionally route a separate signal into the **sidechain** — a kick drum, a DI guitar, MIDI — to give RhythmEcho a cleaner rhythm to follow while processing something different through the main
-4. Start at **1/1** in the Fractions grid — you'll hear the exact timing of your playing echoed back
-5. Try other fractions to multiply, subdivide, or offset the rhythm
-6. Use **Plain** or **Fancy** mode to change how the echo sounds when timing shifts
+the [[wiki/Cascade-Meter|cascading visuals]] are more than eye candy, they give at-a-glance information about what RhythmEcho is doing.  
 
----
+It's built for musicians, producers, and sound designers. Designed for performance, elegant in the studio, and a secret soundtrack weapon, if you are a musician or sound artist of any sort you should give it a try (oh, I guess if you are reading this you have!).
 
-## Some Things It's Good For
-
-**DI guitar into a distorted amp sim** — feed the clean DI into the sidechain, process the distorted signal through the main in. The gain staging on distorted guitar confuses most transient detectors; this sidesteps that entirely.
-
-**Drums triggering a synth pad** — route the kick or snare into the sidechain, run your pad through the main. The pad echoes on the drum's rhythm.
-
-**MIDI as a timing source** — any MIDI note-on becomes a timing trigger. RhythmEcho processes whatever audio is in the main in but locks to the MIDI rhythm you're playing.
-
-**Prime-denominator reverb wash** — run several instances, same sidechain, each with a different prime denominator. Dense, rhythmically attached, never cluttered. See [How It Works — Primes](How‐It‐Works#special-uses-primes).
-
----
-## What's New in 0.9.7c-beta3/26 2026
-- signed MacOS installer
-
-## What's New in 0.9.7b-beta
-
-- Fixed installers
-- Moved manual to github wiki
-- Turn off main as sc when there is an sc or midi signal
+![RhythmEcho in Sane mode](images/SANE_0.9.8m.png)
 
 ---
 
-## About the Beta
 
-RhythmEcho is a solo project — Rich Rath, Way Music. Each build includes a 2-hour active audio timer (it only counts while audio is passing through the main in). When time runs out, grab the latest build from the [Releases page](../releases). Installing a new version resets the timer. This is not an expiring demo — it's a nudge to stay current during active beta development.
+> [!## Get oriented
+
+- [[Installation]] — get the plugin running in your DAW
+- [[Quick Start]] — first sounds in a few minutes
+- [[How It Works]] — the fractions math behind the timing, worked examples, prime-denominator effects
+- [RhythmEcho Shorts 1](https://www.youtube.com/watch?v=DIH5A4soU5A) short tutorials. Pick a topic.
+- [The guitarist likes it, maybe not the cat though](https://www.youtube.com/watch?v=gWjwU5Jh9SI) there are some fun demos in the tutorials as well.
+
+## Controls
+
+- [[Sane Mode Controls]] — the simplified control set
+- [[FAFO Mode Controls]] — the full control set
+- [[Envelope Graph]] — shaping each echo's volume over time
+- [[Delay Timing]] — Min Delay, Max Delay, and the fractions grid
+- [[Reverse and Speed Effects]] — reverse, 2x, 0.5x playback
+- [[Output EQ]] — P-mode and X-mode (Baxandall-style tilt) EQ
+- [[Stereo and Mid-Side]] — stereo and M/S processing
+- [[Cascade Meter]] — the real-time delay visualization
+
+## More
+
+- [[Presets]] — the factory preset bank
+- [[About]] — who's behind this
+- [[Roadmap]] — what's under consideration
+- [Report a bug or request a feature](../issues)] 
+> Contents
+
+
+---
+
+## Some things it's good for
+
+**DI guitar into a distorted amp sim.** Feed the clean DI into the sidechain, run the distorted signal through the main in. Distorted guitar confuses most transient detectors — feeding the detector a clean signal instead sidesteps that entirely.
+
+**Drums triggering a synth pad.** Route a kick or snare into the sidechain, run a pad through the main in. The pad's echoes lock to the drum's rhythm instead of a fixed delay time.
+
+**MIDI as a timing source.** Any MIDI note-on becomes a timing trigger. RhythmEcho processes whatever audio is coming through the main in but locks its echo timing to the MIDI part you're playing.
+
+**Conjuring a second part out of the first.** Feed drums in and let RhythmEcho's echo trail suggest a bass-line-like pull beneath them — the timing mirror turning one part into the shadow of another.
+
+**Prime-denominator reverb wash.** Run a few instances off the same sidechain, each set to a different prime-denominator fraction (7, 11, 13, 17). The repeats never lock into a clean subdivision, so they build into a dense, evolving, non-repeating wash instead of a metronomic echo. See [[How It Works]] for the fractions math behind it.
+
+---
+## Releases and roadmap
+
+[Release notes and version history](https://github.com/rcrath/Rhythmecho-issues/releases) 
+Roadmap can be found by checking future [milestone](https://github.com/rcrath/Rhythmecho-issues/milestones) issues.
+
+RhythmEcho is a one-person project — Rich Rath, Way Music. [Bug reports and feature requests](https://github.com/rcrath/Rhythmecho-issues/issues), and a little patience are all welcome here. Discuss RhythmEcho on KVR

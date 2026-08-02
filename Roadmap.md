@@ -1,30 +1,23 @@
-# Roadmap & Contributing
+# Roadmap
 
-## What's in 0.9.7b-beta
+RhythmEcho's current feature set is documented across the rest of this wiki — start with [[How It Works]] for the concept, or [[Sane Mode Controls]] and [[FAFO Mode Controls]] for the full control reference. The GitHub [Releases page](../releases) has the changelog for exactly what shipped in each version.
 
-- Three-input routing: main audio, sidechain audio, and MIDI trigger
-- Plain mode (Smooth control) and Fancy mode (Fade/Swell controls)
-- Fractions grid: numerator 1–17, denominator 1–64 plus primes
-- Antichatter, Sensitivity, Comb controls
-- Mono in / mono out (two-instance stereo workaround available — see [Controls](Controls#stereo-workaround))
+This page is for what's *not* built yet — ideas being explored for future versions. Nothing here is scheduled, promised, or guaranteed to ship. Treat it as a look into the workshop, not a commitment.
 
-## New Features Coming in 0.9.8-beta
+## Under consideration
 
-| # | Feature | Description |
-|---|---|---|
-| [#3](../issues/3) | Beat lock | A button that freezes the current delay time — turns sensitivity off so RhythmEcho holds whatever rhythm it last locked onto. Click again or adjust Sensitivity to unlock. |
-| [#4](../issues/4) | Clear buffer on fraction change | Fraction changes with Feedback > 0 create muddy transitions while old feedback decays. Option to clear the buffer on fraction change for clean transitions. |
-| [#5](../issues/5) | LED to anti-chatter | Tie the beat LED to the anti-chatter threshold so it shows only the triggers that actually set a delay, not every detected hit. |
-| [#6](../issues/6) | Pre-sidechain filters | Dual HPF/LPF before the timing detector to isolate specific instruments (e.g. LP at 120 Hz to emphasize kick, HP at 1 kHz for hi-hats). Includes a post-filter sidechain monitor. |
-| [#9](../issues/9) | Slew and overshoot | Add momentum to delay-time changes — slew for gradual glide, overshoot for bounce. |
-| [#10](../issues/10) | Stereo | Full stereo implementation. |
-| [#11](../issues/11) | Release and documentation workflow | Stable release pipeline and beta tester documentation (this wiki is part of it). |
+- **Golden-ratio and Fibonacci delay multipliers** — an alternative to the fractions grid, using golden-ratio or Fibonacci-derived ratios instead of simple numerator/denominator fractions, for a different flavor of rhythmic relationship between the echo and the source.
+- **In-app update checking** — a way for the plugin to tell you when a newer version is available, and possibly install it, instead of checking the website by hand.
+- **Delay-time-driven pan and filter sweeps** — using the detected delay time itself to drive movement in panning or filtering, so the stereo/tonal motion tracks the same rhythm the echo does.
+- **MIDI-out forwarding of delayed notes** — sending the delayed hits back out as MIDI, not just audio, potentially with MPE support, so the delayed rhythm could trigger other instruments.
+- **Visual and branding polish** — further work on the plugin's look, theming, and overall visual identity.
+- **A fuller preset-management system** — more capability around organizing, browsing, and managing presets than the current setup offers.
 
 ## How to Contribute
 
-**Report bugs and request features** — use the [Issues tab](../issues). Search existing issues before opening a new one.
+**Report bugs and request features** — use the [Issues tab](../issues). Search existing issues before opening a new one; it saves everyone time and helps keep the roadmap focused.
 
-**Get updates** — check the [Releases page](../releases) for the latest build. File an issue if you need something that hasn't been posted yet.
+**Get updates** — check the [Releases page](../releases) for the latest build.
 
 ---
 
