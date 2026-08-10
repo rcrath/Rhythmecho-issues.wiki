@@ -20,7 +20,7 @@ I am building RhythmEcho for musicians, producers, and sound designers. Designed
 ---
 
 
-> [!## Get oriented
+> ## Get oriented
 
 - [[Installation]] — get the plugin running in your DAW
 - [[Quick Start]] — first sounds in a few minutes
