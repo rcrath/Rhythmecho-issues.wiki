@@ -1,14 +1,8 @@
 # RhythmEcho: Free the Beats
 
-> [!Skip the intro]
-> - [[demo limitations]]
-> - [[Installation]]
-> - [[Quick-Start]]
->-  [[FAFO]]!
+>Not sure what RhythmEcho is about? Read on.  Have it [[installed|installation]] but have not tried it yet? **PLEASE** go through the brief [[Quick-Start]] tutorial! Want to know how the demo works? [[demo limitations]]. Looking for trouble? [[FAFO]].
 
-Not sure what RhythmEcho is about? Read on.  Have it installed but have not tried it yet? **PLEASE** go through the brief [[Quick-Start]] tutorial!  
-
-## **Play a rhythm. The echo follows you.**
+## Play a rhythm. The echo follows you.
 RhythmEcho listens to how you play and creates echoes timed to your rhythm — not to a metronome, not to a BPM, not synced, not on any grid but the rhythm you give it instead of it giving you. RhythmEcho listens to the timing of what you actually play — or a sidechain input, or MIDI — and continuously re-derives its echo time from that. A timing mirror:  Play faster, the echoes get shorter. Play slower, they stretch out. Go loose, they go loose with you. It's a timing mirror, not a conventional tempo-locked delay. 
 
 you can get wild glitchy runaway sounds that go on forever. Don't let the extremes fool you into thinking that it is only good for mad professor experimental dub outings though. RhythmEcho can also be used so subtly that the effect is practically subliminal, but you will immediately notice its absence when you turn it off.  It can provide just that little extra bit of sparkle, polish, or -- one of the secret weapons -- [[time glue]] that can take your tracks to the next level.  
