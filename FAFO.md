@@ -7,11 +7,11 @@ image insert here
 
 Walk through the sections of FAFO mode here, optionally with links to detail pages for either sections or controls.  Use function groups?
 
-## SC Filter
+## [[SC Filter]]
 
 ## Sensor
 
-## [[Delay Timing]] minimum and maximum delat times
+## [[Delay Timing]] minimum and maximum delay times
 
 ## xFeedback
 
