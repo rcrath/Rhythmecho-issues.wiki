@@ -9,7 +9,7 @@ Walk through the sections of FAFO mode here, optionally with links to detail pag
 
 ## [[SC Filter]]
 
-## Sensor
+## [[Onset Sensor]]
 
 ## [[Delay Timing]] minimum and maximum delay times
 
