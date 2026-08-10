@@ -6,6 +6,8 @@
 > - [[Quick-Start]]
 >-  [[FAFO]]!
 
+Not sure what RhythmEcho is about? Read on.  Have it installed but have not tried it yet? **PLEASE** go through the brief [[Quick-Start]] tutorial!  
+
 ## **Play a rhythm. The echo follows you.**
 RhythmEcho listens to how you play and creates echoes timed to your rhythm — not to a metronome, not to a BPM, not synced, not on any grid but the rhythm you give it instead of it giving you. RhythmEcho listens to the timing of what you actually play — or a sidechain input, or MIDI — and continuously re-derives its echo time from that. A timing mirror:  Play faster, the echoes get shorter. Play slower, they stretch out. Go loose, they go loose with you. It's a timing mirror, not a conventional tempo-locked delay. 
 
