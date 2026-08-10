@@ -26,7 +26,7 @@ The default setting will give you a sense of how the echo varies with your playi
 
 With distorted guitars in particular, I find it best to put the direct output of the unamplified guitar signal into the [[sidechain]] (more on that later) and the distorted guitar through the main input. this will allow the rhythm of your playing to control the delay on even the most sludgy stoner doom death screamo djent you can throw at it.  The sidechain does not have to be the same instrument though. Lots of creative and practical options open up from combining the sidechain from one instrument with the echo on another.  
 
-If you run into trouble with, say, an ambient pad, just use the [[MIDI sensor]] in the [[sidechain selector]] row. Then RhythmEcho uses each MIDI note as the transient that we build the echo on.  This is great for pads and strings if you have trouble sensing the audio onsets, or just if you want guaranteed that one note is one onset. 
+If you run into trouble with, say, an ambient pad, just use the MIDI sensor in the [[SC selector]] row. Then RhythmEcho uses each MIDI note as the transient that we build the echo on.  This is great for pads and strings if you have trouble sensing the audio onsets, or just if you want guaranteed that one note is one onset. 
 
 
 ## Fractions Shape the Echo
