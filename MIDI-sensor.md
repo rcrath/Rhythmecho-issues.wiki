@@ -1,1 +1,0 @@
-Takes MIDi notes instead of audio as the onsets
