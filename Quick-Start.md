@@ -50,6 +50,7 @@ Don't let the extremes fool you into thinking RhythmEcho is only good for mad-pr
 
 This introduction gives you a core understanding of how the echo works, and this much of RhythmEcho — what I call "RhythmEcho Sane" — will always be free. But you know you want to [[FAFO]], so carry on.
 
+Need a little more structure? Return [[Home]]
 
 ![RhythmEcho in Sane mode, preset 000](images/RhythmEcho-Sane-GUI.png)
 
