@@ -37,7 +37,7 @@ Try different combinations. As you shorten the times, you walk through a lively 
 
 Fractions **are not standard time divisions**! They take the time between the LED flashes as their base and then multiply by the fraction ratio.  So, if you play steady quarter notes with the fraction set to 1/1 you get quarter notes out. 1/4 will get you sixteenth notes, and 2/1 will get you half notes. By using the divisions of 2 and 3, you can get dotted notes and triplets too.
 
-> [!NOTE] RhythmEcho has two fully independent channels, A and B (or, as we will see in a moment, Mid and Side). By default they are [[linked channels|linked]] and only show one. Unsetting the link button for any control set exposes both independent channels.
+> [!NOTE] RhythmEcho has two fully independent channels, A and B (or, as we will see in a moment, Mid and Side). By default they are [[linked|linked channels]] and only show one. Unsetting the link button for any control set exposes both independent channels.
 
 
 ## How Feedback Builds it up (or tears it down)
