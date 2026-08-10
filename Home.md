@@ -11,7 +11,7 @@ RhythmEcho listens to how you play and creates echoes timed to your rhythm — n
 
 you can get wild glitchy runaway sounds that go on forever. Don't let the extremes fool you into thinking that it is only good for mad professor experimental dub outings though. RhythmEcho can also be used so subtly that the effect is practically subliminal, but you will immediately notice its absence when you turn it off.  It can provide just that little extra bit of sparkle, polish, or -- one of the secret weapons -- [[time glue]] that can take your tracks to the next level.  
 
-the [[wiki/Cascade-Meter|cascading visuals]] are more than eye candy, they give at-a-glance information about what RhythmEcho is doing.  
+the [[Cascade-Meter|cascading visuals]] are more than eye candy, they give at-a-glance information about what RhythmEcho is doing.  
 
 It's built for musicians, producers, and sound designers. Designed for performance, elegant in the studio, and a secret soundtrack weapon, if you are a musician or sound artist of any sort you should give it a try (oh, I guess if you are reading this you have!).
 
