@@ -20,12 +20,8 @@ The full formula, worked examples, and the prime-denominator special case are co
 
 ## Swoop / Snap
 
-When the delay time changes — a new fraction, a new detected interval, anything that moves the number — RhythmEcho can either jump straight to the new time or glide toward it. That glide (with optional overshoot) is **Swoop**; **Snap** is the immediate, no-glide behavior. Together they're the controls for how audible or smooth a delay-time change sounds.
+When the delay time changes — a new fraction, a new detected interval, anything that moves the number — RhythmEcho can either jump straight to the new time or glide toward it. That glide (with optional overshoot) is **Swoop**; **Snap** is the overshoot that happens once the current delay time is reached. Together they're the controls for how audible or smooth a delay-time change 
 
-Reach for Swoop when jumpy, sudden delay-time changes are drawing attention to themselves — gliding between times smooths that transition into something closer to a pitch-bend than a hard cut. Reach for Snap when you want every timing change to land immediately and precisely, no glide.
-
-A shared **Before / After / Both / Off** button row controls *where* the glide happens relative to the Fractions math — before the fraction grid divides the interval, after it, both, or neither. One shared **Relative / Absolute** mode toggle per channel pair governs both channels together — there's no separate per-channel version of this mode, they move as a pair.
-
+**Relative / Absolute** relative uses the current delay time, either before it is fractioned or after (or both). Absolute is a more traditional fixed time glide.  
 ---
-
-*RhythmEcho is a one-person project — if something here doesn't match what you're seeing, it's worth a bug report rather than an assumption you did something wrong.*
+Free the beats!
